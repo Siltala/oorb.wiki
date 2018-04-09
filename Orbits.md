@@ -21,3 +21,12 @@ will process each object separately and write the output to a separate set of fi
 
 > `oorb --task=lsl --obs-in=OBSERVATIONFILE --orb-in=ORBITFILEIN --orb-out=ORBITFILEOUT`
 
+## --task=simplex ## 
+
+## --task=observation_sampling ##
+
+## --task=vov ## 
+
+## --task=vomcmc ##
+
+## --task=covariance_sampling ##
