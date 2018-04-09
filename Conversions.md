@@ -11,3 +11,4 @@
 ## --task=utc2tai ##
 ## --task=utc2tt ##
 ## --task=deg2radec ##
+## --task=2planetocentric ##
