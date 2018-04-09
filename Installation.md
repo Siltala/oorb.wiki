@@ -2,15 +2,11 @@
 
 ## Requirements ##
 
-  * svn
+  * git
   * make
   * a Fortran 90/95 compiler
-  * ncftpget
-  * gnuplot
-  * latex
-  * dvips
-  * ...
 
+Optionally, you may also wish to install gnuplot which OOrb uses for plotting and latex for compiling some additional documentation.
 
 ## Compiling ##
 
@@ -33,7 +29,7 @@ Now you have a working executable called `oorb` in the `OORBROOT/main/` director
 
 ### Planetary ephemerides ###
 
-The [DE405](http://ssd.jpl.nasa.gov/?planet_eph_export) planetary ephemerides provided by the [Solar System Dynamics Group](http://ssd.jpl.nasa.gov/) at the Jet Propulsion Laboratory need to be converted to binary format (e.g., `de405.dat`) only once by doing
+The [DE405](http://ssd.jpl.nasa.gov/?planet_eph_export) planetary ephemerides provided by the [Solar System Dynamics Group](http://ssd.jpl.nasa.gov/) at the Jet Propulsion Laboratory need to be converted to binary format (e.g., `de430.dat`) only once by doing
 
 > `cd OORBROOT/data/JPL_ephemeris/`
 
@@ -43,7 +39,7 @@ The [DE405](http://ssd.jpl.nasa.gov/?planet_eph_export) planetary ephemerides pr
 
 ### BC430 Asteroid ephemerides ### 
 
-Usage of the BC430 asteroid ephemerides (Baer & Chesley, 2017)
+Usage of the BC430 asteroid ephemerides [(Baer & Chesley, 2017)](http://iopscience.iop.org/article/10.3847/1538-3881/aa7de8/pdf)
 requires the files `asteroid_ephemeris.txt`, `asteroid_masses.txt`,
 and `asteroid_indices.txt`. These can be obtained as follows:
 
@@ -66,15 +62,11 @@ updates a file called `OBSCODE.dat`.
 
 ### ET minus UT ###
 
-Update via the OOrb git repository by
-
-> `git pull ET-UT.dat`
+Updated via the OOrb git repository.
 
 ### TAI minus UTC ###
 
-Update via the OOrb git repository by
-
-> `git pull TAI-UTC.dat`
+Updated via the OOrb git repository.
 
 ## Setting environment variables ##
 
