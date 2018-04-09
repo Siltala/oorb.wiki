@@ -2,6 +2,8 @@
 * [Installation](https://github.com/Siltala/oorb/wiki/Installation)  
 * [Usage](https://github.com/Siltala/oorb/wiki/Usage)
   * [Orbit determination](https://github.com/Siltala/oorb/wiki/Orbits)
+  * [Data and time conversions](https://github.com/Siltala/oorb/wiki/Conversions)
+  * [Miscellaneous tasks](https://github.com/Siltala/oorb/wiki/Misc)
 * [FAQ](https://github.com/Siltala/oorb/wiki/FAQ)
  * [--task=ranging](https://github.com/Siltala/oorb/wiki/Ranging)
    * [--task=lsl](https://github.com/Siltala/oorb/wiki/lsl)
