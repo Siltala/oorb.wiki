@@ -8,11 +8,22 @@ The full path to the OOrb configuration file is specified by
 
 in this order. That is, option #1 overrides #2 which overrides #3. The path to the default configuration file is `OORBROOT/main/oorb.conf`.
 
+## Supported file formats ##
+
+For observations OOrb currently supports the both current and new MPC formats (.mpc and .mpc3) alongside the • Data Exchange Standard format used by e.g. Pan-STARRS (.des).
+
+For orbits OOrb currently supports OpenOrb's own format (.orb) in addition to the Data Exchange Standard format.
+
+# Computing orbital-elements based on observed positions #
+
+OOrb supports several different algorithms for asteroid orbit computation given astrometric algorithms.
+These include the following:
+
 ## --task=ranging ##
 
-To compute an orbital solution given astrometric observations, do
 
-> `oorb --task=ranging --obs-in=OBSERVATIONFILE --orb-out=ORBITFILE`
+
+> `oorb --task=ranging --obs-in=OBSERVATIONFILE --orb-out=ORBITFILEOUT`
 
 where `OBSERVATIONFILE` (use of suffix, such as **.mpc or**.des, is mandatory!) contains the input astrometry and `ORBITFILE` contains the resulting sampled orbital-element probability-density function (PDF) in OOrb format. The orbits will be written to standard out if `--orb-out=` is omitted.
 
