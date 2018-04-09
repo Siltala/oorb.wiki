@@ -24,6 +24,13 @@
    * [--task=tisserand_parameters](https://github.com/Siltala/oorb/wiki/tisserand_parameters)
    * [--task=jacobi_constants](https://github.com/Siltala/oorb/wiki/jacobi_constants)
    * [--task=apoapsis_distance](https://github.com/Siltala/oorb/wiki/apoapsis_distance)
+   * [--task=periapsis_distance](https://github.com/Siltala/oorb/wiki/periapsis_distance)
+   * [--task=moid](https://github.com/Siltala/oorb/wiki/moid)
+   * [--task=obs_timespan](https://github.com/Siltala/oorb/wiki/obs_timespan)
+   * [--task=obs_angular_arc](https://github.com/Siltala/oorb/wiki/obs_angular_arc)
+
+   * [--task=fou](https://github.com/Siltala/oorb/wiki/fou)
+   * [--task=obsplanner](https://github.com/Siltala/oorb/wiki/obsplanner)
    * [--task=vov](https://github.com/Siltala/oorb/wiki/vov)
    * [--task=vomcmc](https://github.com/Siltala/oorb/wiki/vomcmc)
    * [--task=covariance_sampling](https://github.com/Siltala/oorb/wiki/covariance_sampling)
