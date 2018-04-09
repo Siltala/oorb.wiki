@@ -1,5 +1,10 @@
 * [Introduction](https://github.com/Siltala/oorb/wiki)  
 * [Installation](https://github.com/Siltala/oorb/wiki/Installation)  
-* [Usage](https://github.com/Siltala/oorb/wiki/Usage
-   * --task=ranging
+* [Usage](https://github.com/Siltala/oorb/wiki/Usage)
+   * [--task=ranging](https://github.com/Siltala/oorb/wiki/Ranging)
+   * [--task=lsl](https://github.com/Siltala/oorb/wiki/lsl)
+   * [--task=2oorbpdf](https://github.com/Siltala/oorb/wiki/2oorbpdf)
+   * [--task=2oorb](https://github.com/Siltala/oorb/wiki/2oorb)
+   * [--task=orb2des](https://github.com/Siltala/oorb/wiki/orb2des)
+   * [--task=obs2des](https://github.com/Siltala/oorb/wiki/obs2des)
 * [FAQ](https://github.com/Siltala/oorb/wiki/FAQ)
